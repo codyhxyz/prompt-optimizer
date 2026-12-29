@@ -5,7 +5,7 @@
   },
   "owner": {
     "name": "Cody Hergenroeder",
-    "email": "chergenroeder135@gmail.com"
+    "email": "plugins@codyh.xyz"
   },
   "plugins": [
     {
@@ -15,7 +15,7 @@
       "source": "./",
       "author": {
         "name": "Cody Hergenroeder",
-        "email": "chergenroeder135@gmail.com"
+        "email": "plugins@codyh.xyz"
       }
     }
   ]
